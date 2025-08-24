@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TFS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+
+  <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+</head>
+
+<body>
+
+  <!-- Top Header (Everything Horizontal) -->
+  <header class="top-header">
+    <!-- Logo + Title + Small text -->
+    <div class="logo-section">
+      <img src="img/TFS_LOGO-.png" alt="Truva Logo" class="logo" />
+      <div class="slogan">
+        <p class="title">Truva Financial Services LLC</p>
+        <small>License No: 1528706</small>
+      </div>
+    </div>
+
+    <!-- Contact Info Horizontal -->
+    <div class="contact-section">
+      <span><i class="fas fa-phone-alt"></i> +971 58 561 9500</span>
+      <span><i class="fas fa-envelope"></i> business@truva.ae</span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="button-section">
+      <!-- <button class="btn dark" onclick="openModal()">Loan Calculator</button> -->
+     <a href="contact.html#call" class="btn blue">Book a Consultant</a>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+       <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope-open-text"></i> Contact Us</a></li>
+    </ul>
+
+    <!-- <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+    </div> -->
+  </nav>
+
+   <!-- ✅ Loan Calculator Modal -->
+  <div class="modal" id="loanModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2>Loan Calculator</h2>
+
+      <label for="amount">Loan Amount (OMR)</label>
+      <input type="number" id="amount" placeholder="Enter loan amount">
+
+      <label for="interest">Interest Rate (%)</label>
+      <input type="number" id="interest" placeholder="Enter interest rate">
+
+      <label for="years">Loan Term (Years)</label>
+      <input type="number" id="years" placeholder="Enter loan term in years">
+
+      <button class="calc-btn" onclick="calculateLoan()">Calculate</button>
+
+      <div class="result" id="result" style="display:none;">
+        <p><strong>Monthly Payment:</strong> <span id="monthly"></span> OMR</p>
+        <p><strong>Total Payment:</strong> <span id="total"></span> OMR</p>
+        <p><strong>Total Interest:</strong> <span id="interestPaid"></span> OMR</p>
+      </div>
+    </div>
+  </div>
+  <!-- ✅ End Loan Calculator Modal -->
+
+
+  <!-- Hero Section -->
+<section class="hero-banner">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Financial & banking services advisior...</h1>
+    <p>Discover personalized solutions tailored to your business needs..</p>
+    <button class="explore-btn">Explore</button>
+  </div>
+</section>
+
+<!-- About Section -->
+<!-- About Us Section -->
+<section class="about-section" id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2 class="section-title">About Us</h2>
+      <h3 class="section-subtitle">Truva Financial Services LLC</h3>
+      <p>
+        We are pleased to introduce TRUVA FINANCIAL SERVICES LLC <strong></strong> a UAE-based professional outsourcing company
+        that has high level of competencies in sales and business acquisition services to the banking and financial services
+        sector. TRUVA is a subsidiary of FINNVESTO (Innovative Solutions International LLC Oman) part of Al Harthy
+        Investments. The synopsis of FINNVESTO Oman is provided below for your ready reference. Though TRUVA is new to
+        UAE market the directors and the key team members has extensive experience (25yrs +) in the Banking Sector
+      </p>
+      <!-- <ul class="about-list">
+        <li><i class="fas fa-check-circle"></i> Corporate Tax Filing</li>
+        <li><i class="fas fa-check-circle"></i> VAT Registration & Return Filing</li>
+        <li><i class="fas fa-check-circle"></i> Business Advisory Services</li>
+      </ul> -->
+    </div>
+    <div class="about-image">
+      <img src="img/download.png" alt="Truva Financial Office" />
+    </div>
+  </div>
+</section>
+
+<section class="what-we-do-section-with-bg">
+  <div class="overlay">
+    <div class="container">
+      <div class="what-we-do-content">
+        <div class="text-column">
+          <h2>What We Do</h2>
+          <ul>
+            <li>Business Outsourcing</li>
+            <li>Business Process Outsourcing</li>
+            <!-- <li>Channel Partner for H2O.ai</li> -->
+            
+            <li>COLLECTLY Payment Business Aggregator</li>
+             <li>Contact centre development & operations</li>
+          </ul>
+        </div>
+        <div class="image-column">
+        
+        </div>
+      </div>
+
+      <!-- Contact Info Section -->
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="icon-circle">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div>
+            <h4>Email Us</h4>
+            <p>business@truva.ae</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="icon-circle">
+            <i class="fas fa-phone-alt"></i>
+          </div>
+          <div>
+            <h4>Call Us</h4>
+            <p>+971 58 561 9500</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vision-mission-section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Vision & Mission</h2>
+      <p>What drives us forward and keeps us focused</p>
+    </div>
+
+    <div class="vision-mission-content">
+      <div class="card">
+        <div class="icon"><i class="fas fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To become a leading force in delivering innovative, sustainable, and reliable business solutions that empower organizations globally.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To provide exceptional services and value through strategic partnerships, advanced technologies, and a client-centric approach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-us-section" id="why">
+  <div class="container">
+    <div class="why-us-title">
+      <h2>Why<br>Us?</h2>
+    </div>
+    <div class="why-us-cards">
+      <div class="why-card animate">
+        <i class="fas fa-chart-line icon"></i>
+        <h4>Deep Market Knowledge</h4>
+        <p>Extensive understanding of the UAE financial market, customer behavior, and regulations.</p>
+      </div>
+      <div class="why-card animate">
+        <i class="fas fa-network-wired icon"></i>
+        <h4>Extensive Network</h4>
+        <p>Strong ties with businesses, organizations, and individuals across UAE and Oman.</p>
+      </div>
+      <div class="why-card animate">
+        <i class="fas fa-check-circle icon"></i>
+        <h4>Proven Track Record</h4>
+        <p>Proven ability to deliver quality leads and acquire customers for financial institutions.</p>
+      </div>
+      <div class="why-card animate">
+        <i class="fas fa-database icon"></i>
+        <h4>Data-Driven Approach</h4>
+        <p>Utilizing analytics and tech tools to maximize lead generation performance.</p>
+      </div>
+      <div class="why-card animate">
+        <i class="fas fa-landmark icon"></i>
+        <h4>Omani Banking Expertise</h4>
+        <p>Local teams with deep cultural and financial understanding in UAE and Oman.</p>
+      </div>
+      <div class="why-card animate">
+        <i class="fas fa-shield-alt icon"></i>
+        <h4>Compliance Focus</h4>
+        <p>Strict adherence to regulations, risk management, and ethical standards.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="services-section alt-bg" id="service">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <img src="img/card1.jpg" alt="Business Acquisition">
+        <h3>Business Acquisition & Expansion</h3>
+        <p>We offer AI-powered payment solutions for Retail and SME businesses, enabling smarter transaction processing, fraud detection, and personalized customer experiences</p>
+      </div>
+
+      <div class="service-card reveal">
+        <img src="img/card2.jpg" alt="Process Outsourcing">
+        <h3>Business Process Outsourcing</h3>
+        <p>Our integrated management solutions streamline lead generation, document handling, DC/CC delivery processes enhancing operational efficiency,
+           data accuracy, and customer responsiveness across all business functions.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <img src="img/card3.jpg" alt="Campaign Management">
+        <h3>Campaign & Lead Management</h3>
+        <p>Our Bulk SMS Management platform enables targeted, customized messaging for lead generation
+           campaigns, ensuring high engagement, better conversion rates, and streamlined communication with your audience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section">
+  <div class="container">
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <img src="img/card4.jpg" alt="AI Enablers">
+        <h3>AI Enablers</h3>
+        <p>We leverage AI-driven credit analytics and payment behavior insights to boost customer retention by 
+          offering personalized experiences, proactive risk management, and smarter financial decision-making.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <img src="img/card5.jpg" alt="Business Ecosystem">
+        <h3>Business Ecosystem</h3>
+        <p>Our Work In Progress (WIP) tracking system provides real-time visibility into ongoing tasks, projects, helping businesses o
+          ptimize workflows, allocate resources efficiently, and ensure timely delivery.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <img src="img/card6.jpg" alt="Payment Gateway">
+        <h3>Payment Aggregator</h3>
+        <p>Our Merchant Acquiring services enable businesses to accept a wide range of digital payments securely and efficiently, 
+          supporting seamless transactions through POS, online, and mobile platforms</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team-section" id="team">
+  <h2>Meet Our Team</h2>
+  <div class="team-grid">
+    
+    <div class="team-card">
+      <img src="img/harthy_sir-new.png" alt="Team Member 1">
+      <h3>Mohammed Sulaiman Hamad  Al Harthy</h3>
+      <p>Chairman AHI Group</p>
+      <div class="team-socials">
+        <!-- <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a> -->
+      </div>
+    </div>
+
+   
+
+    <div class="team-card">
+      <img src="img/babu_sir.jpg" alt="Team Member 3">
+      <h3>Babu Musthafa Samad</h3>
+      <p>Executive Director</p>
+      <div class="team-socials">
+        <!-- <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+      </div>
+    </div>
+
+      <div class="team-card">
+      <img src="img/abel_1.jpg" alt="Team Member 3">
+      <h3>Abel George Abraham</h3>
+      <p>Executive Director</p>
+      <div class="team-socials">
+        <!-- <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+      </div>
+    </div>
+
+     <div class="team-card">
+      <img src="img/aniesh1-.png" alt="Team Member 2">
+      <h3>Aniesh Abdulaziz</h3>
+      <p>Chief Business Officer</p>
+      <div class="team-socials">
+        <!-- <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a> -->
+      </div>
+    </div>
+
+   
+
+  </div>
+</section>
+
+
+
+<!-- Our Promises Section -->
+<section class="our-promises">
+  <h2>Our Promises</h2>
+  <div class="promise-buttons">
+    <button>Customer Satisfaction Score</button>
+    <button>Service Quality</button>
+    <button>Turnaround Time</button>
+    <button>Lowest Cost to Income Ratio</button>
+  </div>
+</section>
+<section class="our-approach">
+  <h2 data-aos="fade-up">Our Approach</h2>
+  <div class="approach-grid">
+
+    <div class="approach-card" data-aos="fade-up">
+      <i class="fas fa-bullhorn fa-2x" style="color:#102869; margin-bottom:15px;"></i>
+      <h3>1. Customer Acquisition & Lead Generation</h3>
+      <ul>
+        <li>Targeted marketing using various channels.</li>
+        <li>Lead qualification & nurturing.</li>
+        <li>Focused product campaigns.</li>
+        <li>Maximize conversion rates.</li>
+      </ul>
+    </div>
+
+    <div class="approach-card" data-aos="fade-up" data-aos-delay="100">
+      <i class="fas fa-chart-line fa-2x" style="color:#102869; margin-bottom:15px;"></i>
+      <h3>2. Market Research & Analysis</h3>
+      <ul>
+        <li>Identify market trends & segments.</li>
+        <li>Competitive benchmarking.</li>
+        <li>Data-driven optimization.</li>
+        <li>Support lead generation.</li>
+      </ul>
+    </div>
+
+    <div class="approach-card" data-aos="fade-up" data-aos-delay="200">
+      <i class="fas fa-handshake fa-2x" style="color:#102869; margin-bottom:15px;"></i>
+      <h3>3. Partnership Development</h3>
+      <ul>
+        <li>Strategic business alliances.</li>
+        <li>Industry/community collaborations.</li>
+      </ul>
+    </div>
+
+    <!-- <div class="approach-card" data-aos="fade-up" data-aos-delay="300">
+      <i class="fas fa-balance-scale fa-2x" style="color:#102869; margin-bottom:15px;"></i>
+      <h3>4. Compliance & Regulatory Adherence</h3>
+      <ul>
+        <li>Central Bank of Oman compliance.</li>
+        <li>KYC, AML & data security policies.</li>
+      </ul>
+    </div> -->
+
+    <div class="approach-card single" data-aos="fade-up" data-aos-delay="400">
+      <i class="fas fa-users-cog fa-2x" style="color:#102869; margin-bottom:15px;"></i>
+      <h3>5. Customer-Centric Strategy</h3>
+      <ul>
+        <li>Personalized engagement strategies.</li>
+        <li>Omni-channel support integration.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="img/TFS_LOGO-.png" alt="Logo" class="footer-logo" />
+        <div class="company-info">
+          <h4>Truva Financial Services LLC</h4>
+          <p><strong>Our Workplace</strong><br>
+           Desmal Al Suwaidi, Al Quoz Industrial 1, Dubai, UAE<br>
+            <!-- 📞 +968 98991550<br>
+            ☎️ +968 98982346<br> -->
+            📧 business@truva.ae<br>
+            <!-- 📧 sales@finnvesto.com -->
+          </p>
+          <div class="social-icons">
+            <!-- Add social icons here -->
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h5>Quick Links</h5>
+          <ul>
+  <li><a href="home.html">Home</a></li>
+  <li><a href="about.html">About Us</a></li>
+  <li><a href="services.html">Our Services</a></li>
+  <li><a href="contact.html">Contact Us</a></li>
+</ul>
+        </div>
+        <div class="privacy-links">
+          <h5>Privacy</h5>
+          <ul>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Working Hours</h5>
+          <p>Monday – Friday<br>08:00 am – 06:00 pm<br>Saturday<br>09:30 am – 01:00 pm</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© truva.ae, All Rights Reserved. Designed by AHI_IT</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<!-- FontAwesome (for icons) -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+<!-- FontAwesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+<!-- FontAwesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<!-- AOS Script -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // animation duration
+    once: true      // animate once when scrolled into view
+  });
+</script>
+
+</body>
+</html>
